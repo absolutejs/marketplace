@@ -5,6 +5,16 @@
 		{
 			"changes": [
 				{
+					"kind": "changed",
+					"summary": "License: production use depends on good standing under any commercial agreement with the Licensor, and the license gains a termination clause with a 30-day cure period"
+				}
+			],
+			"date": "2026-12-09",
+			"version": "0.1.9"
+		},
+		{
+			"changes": [
+				{
 					"detail": "The wallet peer range stopped below 0.10, so an app on @absolutejs/wallet 0.10 installed a second copy for this package. It now accepts 0.9.1 through 0.10.x. wallet 0.10 refuses a transaction that posts twice to one account, and a sale could: the platform selling its own listing is both seller and fee account, and the platform buying one is both buyer and fee account. planSaleSettlement now combines entries per account, so such a sale posts once to the platform with the net amount.",
 					"kind": "fixed",
 					"summary": "Accepts @absolutejs/wallet 0.10 and posts once per account in a sale",
