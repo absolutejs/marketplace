@@ -6,6 +6,16 @@
 			"changes": [
 				{
 					"kind": "fixed",
+					"summary": "Support Wallet 0.14 with Agency 0.9."
+				}
+			],
+			"date": "2026-12-22",
+			"version": "0.1.12"
+		},
+		{
+			"changes": [
+				{
+					"kind": "fixed",
 					"summary": "Installs alongside @absolutejs/wallet 0.11: the wallet peer range now admits 0.11 (>=0.9.1 <0.12.0), so projects on the current wallet get one copy instead of a peer conflict"
 				}
 			],
